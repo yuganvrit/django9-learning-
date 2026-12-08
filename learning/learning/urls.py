@@ -21,6 +21,8 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('auth/', include('authentication.urls')),
     path('organization/', include('organization.urls')),
+    path('base/', include('base.urls')),
+    path('generic/', include('generic.urls')),
 ]
 
 
